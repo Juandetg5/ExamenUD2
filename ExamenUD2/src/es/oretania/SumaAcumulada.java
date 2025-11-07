@@ -9,7 +9,10 @@ try {
 	int sumaTotal;
 	sumaTotal = calcularSumaDivisiones(numeros);
 	System.out.println("Suma total de las divisiones: " + sumaTotal);
-	}catch (Exception e) {}
+	}catch (Exception e) {
+		System.out.println("Error ");
+		//He arreglado que no saliese nada en la terminal por que el catch no mostraba nada
+	}
 	}
 	public static int calcularSumaDivisiones(int [] numeros) throws Exception {
 		int suma = 0;
